@@ -4,11 +4,11 @@ A web app that classifies the daily behaviour of solar sites into 9 categories (
 
 Morocco is investing heavily in solar energy, and the bigger the plants get, the harder they are to monitor by hand. This project explores how machine learning can read the data a site already produces and flag what is going wrong.
 
-> ![Prediction](docs/prediction.png)
+![Prediction](docs/prediction.png)
 
->![Model insights](docs/insights.png)
+![Model insights](docs/insights.png)
 
->![Solar sites](docs/sites.png)
+![Solar sites](docs/sites.png)
 
 ## What it does
 
