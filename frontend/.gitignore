@@ -1,0 +1,12 @@
+$content = @"
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.ipynb_checkpoints/
+backend/solarguard.db
+.DS_Store
+.vscode/
+"@
+[System.IO.File]::WriteAllText("$PWD\.gitignore", $content, (New-Object System.Text.UTF8Encoding $false))
